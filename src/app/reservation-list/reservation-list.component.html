@@ -1,1 +1,6 @@
 <p>reservation-list works!</p>
+<ul>
+    <li *ngFor="let reservation of reservations">
+        {{ reservation.guestName }}-{{ reservation.guestRoomNumber }}- {{ reservation.checkInDate | date }} to {{ reservation.checkOutDate | date }}
+    </li>
+</ul>
